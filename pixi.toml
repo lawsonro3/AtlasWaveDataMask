@@ -1,0 +1,17 @@
+[workspace]
+authors = ["Michael Lawson <lawsonro3@gmail.com>"]
+channels = ["conda-forge"]
+name = "Tina Atlas Example"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = ">=3.14.6,<3.15"
+pandas = ">=3.0.5,<4"
+folium = ">=0.20.0,<0.21"
+branca = ">=0.8.2,<0.9"
+geopandas = ">=1.1.4,<2"
+shapely = ">=2.1.2,<3"
+tabulate = ">=0.10.0,<0.11"
